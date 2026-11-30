@@ -1,0 +1,33 @@
+{
+ "h": "88478ed3c1f4",
+ "date": "2026-11-30",
+ "titre": "Firsekibart, inhibiteur de l'IL-1β, dans la lymphohistiocytose hémophagocytaire réfractaire",
+ "question": "Le firsekibart, un inhibiteur de l'IL-1β à action prolongée, permet-il de contrôler l'inflammation à 4 semaines chez des adultes ayant une lymphohistiocytose hémophagocytaire (LHH) réfractaire ?",
+ "contexte": "La lymphohistiocytose hémophagocytaire est un syndrome d'activation immunitaire excessive, avec fièvre, cytopénies, hyperferritinémie, splénomégalie et atteintes d'organes, dont le pronostic est sévère. Elle peut être primitive ou secondaire à une infection, un cancer ou une maladie auto-immune (syndrome d'activation macrophagique).\n\nLe traitement de référence repose sur les corticoïdes, l'étoposide et la ciclosporine, ou sur le ruxolitinib et l'emapalumab dans certaines situations. Une proportion importante de patients reste réfractaire ou rechute, avec peu d'options validées.\n\nL'IL-1β est une cytokine centrale de l'orage cytokinique. L'anakinra, qui bloque l'IL-1, est utilisé hors AMM dans la LHH secondaire et le syndrome d'activation macrophagique, avec des résultats rapportés surtout dans des séries rétrospectives.\n\nLe firsekibart est un anticorps anti-IL-1β à action prolongée. Cet essai mono-bras, promu par un investigateur en Chine (Yini Wang), prévoit d'inclure 20 adultes de 18 à 75 ans remplissant les critères HLH-2004, pour lesquels le médecin juge un inhibiteur de l'IL-1 indiqué. La phase n'est pas précisée dans le registre. Le critère principal est la réponse globale (complète, partielle ou amélioration clinique) au jour 14, et l'étude surveille aussi la tolérance pendant les 4 premières semaines.",
+ "interet": "Il pourrait fournir un premier signal d'efficacité d'un anti-IL-1β à action prolongée dans la LHH réfractaire, en complément de l'anakinra. Étude de petite taille sans comparateur.",
+ "profil": "Des adultes de 18 à 75 ans atteints de LHH réfractaire selon les critères HLH-2004.",
+ "inclusion": [
+  "Âge de 18 à 75 ans",
+  "LHH selon HLH-2004 (au moins 5 critères sur 8 : fièvre, splénomégalie, cytopénies, hypertriglycéridémie ou hypofibrinogénémie, hémophagocytose, activité NK basse, ferritine ≥ 500 µg/L, sCD25 ≥ 2400 U/mL)",
+  "Traitement par inhibiteur de l'IL-1 jugé indiqué par le médecin",
+  "Espérance de vie ≥ 3 mois",
+  "Consentement écrit"
+ ],
+ "exclusion": [
+  "Inhibiteur de l'IL-1 (anakinra, canakinumab, rilonacept) dans les 4 semaines",
+  "Inhibiteur de l'IL-6 (tocilizumab) dans les 8 semaines",
+  "Transplantation d'organe",
+  "Grossesse ou allaitement",
+  "Hypersensibilité connue au produit étudié ou à ses excipients",
+  "Toute situation jugée inappropriée par l'investigateur"
+ ],
+ "bras": [
+  {
+   "nom": "Firsekibart",
+   "traitement": "Firsekibart (inhibiteur de l'IL-1β), dose et rythme non précisés dans le registre"
+  }
+ ],
+ "duree": "4 semaines de traitement et d'évaluation",
+ "critere": "Taux de réponse globale (réponse complète, partielle ou amélioration clinique) au jour 14 après la première dose.",
+ "relu": "2026-11-30"
+}

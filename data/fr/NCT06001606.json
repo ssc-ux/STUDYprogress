@@ -1,0 +1,32 @@
+{
+ "h": "4f5423f1a7d4",
+ "date": "2026-11-30",
+ "titre": "Vaccin zona Shingrix contre placebo dans le lupus systémique : immunogénicité et tolérance",
+ "question": "Deux doses du vaccin recombinant adjuvanté contre le zona induisent-elles une réponse humorale et sont-elles bien tolérées chez les patients atteints de lupus ?",
+ "contexte": "Les patients atteints de lupus érythémateux systémique (LES) ont un risque accru de zona, lié à la maladie elle-même et aux traitements immunosuppresseurs, en particulier aux corticoïdes. Le zona peut y être plus sévère et se compliquer de séquelles douloureuses.\n\nLe vaccin recombinant adjuvanté contre le zona (Shingrix, deux doses) est recommandé chez les adultes immunodéprimés. Chez les patients lupiques, les données sont limitées. Deux questions se posent : la réponse vaccinale est-elle suffisante sous immunosuppresseurs, et la vaccination risque-t-elle de déclencher des poussées de la maladie ?\n\nCette étude de phase 3 est randomisée en quadruple aveugle, contre placebo, monocentrique, menée à l'hôpital universitaire de Séoul (Corée du Sud). Elle a inclus 65 adultes atteints de LES stable, sous corticoïdes et immunosuppresseurs à dose stable. Le critère principal est la fréquence de la réponse humorale positive un mois après la deuxième dose. Une publication de l'étude est parue dans The Lancet Rheumatology en 2024, mais le registre ne présente pas de résultats chiffrés.",
+ "interet": "L'étude documente l'immunogénicité et la tolérance du vaccin Shingrix chez les patients lupiques sous traitement immunosuppresseur. Elle peut aider à étayer la recommandation de vaccination contre le zona dans cette population.",
+ "profil": "Des adultes de 19 ans et plus atteints de lupus érythémateux systémique stable, traités par corticoïdes et immunosuppresseurs.",
+ "inclusion": [
+  "Âge ≥ 19 ans",
+  "LES répondant à au moins 4 critères ACR 1997 ou SLICC/ACR 2012",
+  "LES cliniquement stable",
+  "Corticothérapie ≥ 5 mg/jour d'équivalent prednisolone",
+  "Dose stable depuis au moins 4 semaines d'un immunosuppresseur (antipaludéen, azathioprine, mycophénolate, tacrolimus, méthotrexate ou cyclophosphamide)",
+  "Consentement écrit éclairé"
+ ],
+ "exclusion": [
+  "Grossesse ou allaitement",
+  "Infection aiguë avec température > 38 °C au moment de la vaccination",
+  "Réaction anaphylactique antérieure à un composant du vaccin ou à l'œuf",
+  "Antécédent de syndrome de Guillain-Barré ou de syndrome démyélinisant",
+  "Toute situation ou anomalie biologique faisant courir un risque inacceptable",
+  "Refus de participer"
+ ],
+ "bras": [
+  { "nom": "Shingrix", "traitement": "Vaccin zona recombinant adjuvanté (Shingrix), 2 doses" },
+  { "nom": "Placebo", "traitement": "Placebo, 2 doses" }
+ ],
+ "duree": "3 mois (critère principal évalué 1 mois après la 2e dose)",
+ "critere": "Fréquence de la réponse humorale vaccinale positive un mois après la deuxième dose.",
+ "relu": "2026-11-30"
+}

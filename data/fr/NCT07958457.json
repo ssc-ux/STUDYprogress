@@ -1,0 +1,36 @@
+{
+ "h": "06a946385053",
+ "date": "2026-11-30",
+ "titre": "CAR-T non virales BCMA/CD19 dans les maladies auto-immunes réfractaires",
+ "question": "Une perfusion unique de CAR-T bispécifiques BCMA/CD19 produites sans vecteur viral est-elle sûre et faisable chez des patients ayant une maladie auto-immune systémique en rechute ou réfractaire ?",
+ "contexte": "Le lupus systémique, le syndrome de Sjögren, la sclérodermie systémique, les vascularites associées aux ANCA, le syndrome des antiphospholipides et les myopathies inflammatoires sont des maladies auto-immunes systémiques. Une partie des patients reste en échec des corticoïdes, du cyclophosphamide et des immunosuppresseurs ou biothérapies usuels (rituximab, bélimumab, télitacicept), avec un risque de dommage d'organe cumulatif.\n\nLes CAR-T dirigées contre CD19 permettent une déplétion profonde des lymphocytes B et ont donné des rémissions prolongées sans traitement dans des séries de lupus et d'autres maladies auto-immunes. Cibler en plus BCMA, exprimé par les plasmablastes et les plasmocytes, vise à éliminer aussi les cellules productrices d'auto-anticorps que CD19 n'atteint pas.\n\nLe produit évalué, FIT-(BCMA+CD19)-CAR-T, est une CAR-T bispécifique fabriquée par un procédé non viral, ce qui pourrait simplifier la production et en réduire le coût par rapport aux vecteurs lentiviraux. Les détails de fabrication ne sont pas précisés dans le registre.\n\nCet essai exploratoire de phase 1, monocentrique et mono-bras, est promu par Shanghai First Song Biotechnology avec le First Affiliated Hospital de l'université de Nanchang (Chine). Il prévoit d'inclure 9 adultes de 18 à 70 ans. Après leucaphérèse et lymphodéplétion, chaque patient reçoit une perfusion unique, puis l'efficacité est évaluée à 1, 2, 3, 6, 9 et 12 mois.\n\nLes critères principaux portent sur la sécurité et la faisabilité de fabrication, pas sur l'efficacité.",
+ "interet": "Il s'agit d'une étude exploratoire de sécurité chez peu de patients. Elle pourrait documenter la faisabilité d'une CAR-T BCMA/CD19 non virale dans plusieurs maladies auto-immunes réfractaires, sans modifier la pratique actuelle.",
+ "profil": "Des adultes de 18 à 70 ans atteints de lupus, syndrome de Sjögren, sclérodermie, vascularite à ANCA, syndrome des antiphospholipides ou myopathie inflammatoire, en rechute ou réfractaires.",
+ "inclusion": [
+  "Âge de 18 à 70 ans, ECOG ≤ 2, espérance de vie ≥ 12 semaines",
+  "Maladie auto-immune en rechute ou réfractaire (lupus, Sjögren, sclérodermie, myopathie inflammatoire, vascularite à ANCA, syndrome des antiphospholipides) selon les critères de classification en vigueur",
+  "Échec de plus de 6 mois d'un traitement conventionnel (corticoïdes, cyclophosphamide, immunosuppresseurs ou biothérapies) ou rechute après rémission",
+  "Activité de la maladie mesurée par des scores propres à chaque pathologie (SLEDAI-2K ≥ 6 ou ≥ 8, ESSDAI ≥ 6, BVAS ≥ 15, etc.)",
+  "Polynucléaires neutrophiles ≥ 1,0 G/L, plaquettes ≥ 50 G/L, clairance de la créatinine ≥ 30 mL/min",
+  "FEVG ≥ 45 % et saturation en oxygène > 92 %",
+  "Contraception efficace jusqu'à 12 mois après la dernière dose"
+ ],
+ "exclusion": [
+  "Maladie active du système nerveux central (épilepsie, accident vasculaire cérébral, démence, atteinte auto-immune du SNC)",
+  "Infection non contrôlée ou nécessitant des antimicrobiens intraveineux",
+  "Hépatite B (ADN VHB > 1000 copies/mL) ou C, syphilis, VIH",
+  "Traitement antérieur par CAR-T, thérapie ciblant CD19 ou autre cellule T génétiquement modifiée",
+  "Biothérapie ciblée dans les 4 semaines, prednisone > 20 mg/j ou immunosuppresseur de fond récent",
+  "Infarctus, angioplastie ou cardiopathie significative dans les 12 mois",
+  "Lymphoprolifération ou cancer (hors carcinomes in situ ou cutanés) ; grossesse ou allaitement"
+ ],
+ "bras": [
+  {
+   "nom": "Groupe de traitement",
+   "traitement": "Perfusion intraveineuse unique de CAR-T FIT-(BCMA+CD19) après lymphodéplétion"
+  }
+ ],
+ "duree": "Suivi à 1, 2, 3, 6, 9 et 12 mois après la perfusion, jusqu'à la rechute, un changement de traitement ou un arrêt",
+ "critere": "Incidence des toxicités limitantes dans les 28 jours, événements indésirables et anomalies biologiques liés au traitement jusqu'à 1 an, et proportion de patients pour lesquels la dose voulue de CAR-T peut être fabriquée.",
+ "relu": "2026-11-30"
+}

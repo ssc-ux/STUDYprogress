@@ -1,0 +1,36 @@
+{
+ "h": "67e61a6d8185",
+ "date": "2026-11-30",
+ "titre": "Signature interféron et expression des gènes du complément dans le lupus (étude cas-témoins)",
+ "question": "L'expression de cinq gènes induits par l'interféron est-elle augmentée chez des patients lupiques pakistanais par rapport à des témoins sains, et est-elle liée à l'expression des gènes du complément ?",
+ "contexte": "Le lupus érythémateux systémique est caractérisé par une activation de la voie de l'interféron de type I et par des anomalies du complément. Une signature interféron, c'est-à-dire la surexpression coordonnée de gènes induits par l'interféron (ISG), est retrouvée chez une grande partie des patients et a servi de rationnel à l'anifrolumab, anticorps dirigé contre le récepteur de l'interféron de type I.\n\nLes déficits héréditaires en C1q, C4 et C2 prédisposent au lupus, alors que la consommation du complément (C3 et C4 bas) accompagne l'activité de la maladie, notamment rénale. Les liens entre signature interféron et complément restent mal compris : certaines études associent un score interféron élevé à un complément normal et à une activité plus faible, d'autres montrent qu'une hypocomplémentémie associée à un interféron élevé prédit le passage à un lupus clinique chez des sujets à risque.\n\nLa plupart des données génomiques viennent d'Europe et d'Asie de l'Est ; les populations d'Asie du Sud, dont le Pakistan, sont peu étudiées alors que leur environnement et leur terrain génétique diffèrent.\n\nCette étude transversale monocentrique, menée à l'hôpital Fauji Foundation de Rawalpindi (Foundation University Islamabad, avec Aga Khan University), compare 82 patients lupiques et 42 volontaires sains appariés. L'ARN sanguin est analysé par PCR quantitative pour IFI44, RSAD2, ISG15, USP18 et NRIR, afin de calculer un score de signature interféron, puis de le relier à l'expression de C3, C4A et C4B, au complément sérique et au SLEDAI.",
+ "interet": "Étude de physiopathologie sans effet direct sur la prise en charge. Elle pourrait aider à définir des biomarqueurs propres à la population sud-asiatique et à mieux sélectionner les patients pour les traitements ciblant l'interféron.",
+ "profil": "Des adultes lupiques et des volontaires sains appariés sur l'âge et le sexe, recrutés dans un hôpital pakistanais.",
+ "inclusion": [
+  "Adulte de 18 ans ou plus atteint de lupus selon les critères ACR/EULAR 2019",
+  "Consentement écrit du patient",
+  "Témoins : volontaires sains appariés sur l'âge et le sexe, consentants"
+ ],
+ "exclusion": [
+  "Autre maladie auto-immune, chevauchement avec le lupus, ou lupus induit par un médicament (suspecté ou confirmé)",
+  "Insuffisance d'organe non liée au lupus",
+  "Infection active ou cancer",
+  "Vaccin dans les 3 mois",
+  "Grossesse ou contraception orale (estrogènes)",
+  "Biothérapie ou traitement anti-interféron dans les 6 mois",
+  "Témoins : antécédent personnel ou familial de lupus ou d'autre maladie auto-immune, infection active ou cancer"
+ ],
+ "bras": [
+  {
+   "nom": "Patients lupiques",
+   "traitement": "Adultes lupiques (critères ACR/EULAR 2019), prélèvement sanguin pour mesurer l'expression des gènes de l'interféron"
+  },
+  {
+   "nom": "Volontaires sains",
+   "traitement": "Témoins appariés sur l'âge et le sexe, même prélèvement sanguin"
+  }
+ ],
+ "duree": "Non précisé (prélèvement sanguin ; critères évalués sur 12 mois)",
+ "critere": "Expression de cinq gènes induits par l'interféron (IFI44, RSAD2, ISG15, USP18, NRIR) chez les patients et les témoins, et calcul d'un score de signature interféron, sur 12 mois.",
+ "relu": "2026-11-30"
+}
