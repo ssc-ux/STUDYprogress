@@ -1,0 +1,35 @@
+{
+ "h": "507a7210ec23",
+ "date": "2026-12-07",
+ "titre": "Sirolimus associé aux corticoïdes dans la maladie liée aux IgG4 : essai randomisé chinois",
+ "question": "L'ajout du sirolimus aux corticoïdes n'est-il pas inférieur aux corticoïdes seuls pour prévenir les rechutes de la maladie liée aux IgG4 ?",
+ "contexte": "La maladie liée aux IgG4 (MLIgG4) est une maladie fibro-inflammatoire systémique qui peut atteindre le pancréas, les voies biliaires, les glandes salivaires et lacrymales, le rétropéritoine, les reins ou l'orbite. Les corticoïdes obtiennent une réponse initiale dans la grande majorité des cas, mais les rechutes à la décroissance ou à l'arrêt sont fréquentes. Les immunosuppresseurs d'épargne cortisonique (azathioprine, mycophénolate, cyclophosphamide) et le rituximab sont utilisés avec des niveaux de preuve limités.\n\nLe sirolimus est un inhibiteur de mTOR, utilisé en transplantation, qui freine la prolifération lymphocytaire. La voie mTOR serait activée dans la MLIgG4, ce qui fournit un rationnel pour cette approche. Cet essai multicentrique chinois, promu par le Beijing Tsinghua Chang Gung Hospital, randomise 64 adultes en deux groupes : corticoïdes plus sirolimus ou corticoïdes seuls. Il vise à démontrer la non-infériorité de l'association sur le taux de rechute à 48 semaines, avec une marge de 15 %. Des analyses de protéomique, de métabolomique et de cytométrie de flux chercheront en parallèle des biomarqueurs de réponse. Le registre décrit l'étude à la fois comme ouverte et en double aveugle, ce qui est contradictoire.",
+ "interet": "Si l'association est non inférieure aux corticoïdes seuls, le sirolimus pourrait devenir une option d'épargne cortisonique dans la MLIgG4. Les biomarqueurs explorés pourraient aider à prédire la réponse au traitement.",
+ "profil": "Des adultes atteints de maladie liée aux IgG4 active (index de réponse IgG4-RD RI ≥ 2).",
+ "inclusion": [
+  "Âge ≥ 18 ans",
+  "Critères de classification ACR-EULAR 2019 ou critères diagnostiques japonais 2020 de la MLIgG4",
+  "Maladie active : IgG4-RD Responder Index ≥ 2 au dépistage"
+ ],
+ "exclusion": [
+  "Corticoïdes (> 10 mg/j d'équivalent prednisone), immunosuppresseurs ou biothérapies dans les 3 mois précédents",
+  "Contre-indication ou allergie aux corticoïdes ou au sirolimus",
+  "Autre connectivite associée",
+  "Maladie instable ou non contrôlée autre que la MLIgG4",
+  "Infection active (VHB, VHC, tuberculose) ou cancer dans les 5 dernières années",
+  "Grossesse, projet de grossesse ou allaitement"
+ ],
+ "bras": [
+  {
+   "nom": "Corticoïdes + sirolimus",
+   "traitement": "Glucocorticoïde associé au sirolimus (doses non précisées dans le registre), suivi 48 semaines"
+  },
+  {
+   "nom": "Corticoïdes seuls",
+   "traitement": "Glucocorticoïde en monothérapie (dose non précisée dans le registre), suivi 48 semaines"
+  }
+ ],
+ "duree": "48 semaines",
+ "critere": "Taux de rechute à la semaine 48 chez les patients répondeurs à la semaine 12 (rechute : hausse de l'IgG4-RD RI ≥ 2 ou nécessité de retraiter)",
+ "relu": "2026-12-07"
+}

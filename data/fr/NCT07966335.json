@@ -1,0 +1,32 @@
+{
+ "h": "867aac7e584b",
+ "date": "2026-12-07",
+ "titre": "Acide obéticholique chez des adultes atteints de PTI primaire réfractaire",
+ "question": "L'acide obéticholique, agoniste du récepteur FXR, permet-il d'augmenter les plaquettes chez des adultes ayant un PTI primaire réfractaire ?",
+ "contexte": "Le purpura thrombopénique immunologique (PTI) est une maladie auto-immune où des auto-anticorps et des lymphocytes T cytotoxiques détruisent les plaquettes et en freinent la production. Les corticoïdes, les immunoglobulines intraveineuses, le rituximab, les agonistes du récepteur de la thrombopoïétine et le fostamatinib sont les traitements usuels. Une partie des patients reste réfractaire ou rechute, ce qui justifie de chercher de nouvelles voies.\n\nL'acide obéticholique est un agoniste du récepteur nucléaire FXR (farnesoid X receptor), déjà utilisé dans la cholangite biliaire primitive. FXR est exprimé par des cellules immunitaires et module l'inflammation ; le rationnel serait qu'activer cette voie puisse rétablir une tolérance immunitaire dans le PTI (le registre ne détaille pas le mécanisme). Cet essai de phase 1/2 mono-bras, promu par le Peking University People's Hospital, traite 20 adultes pendant 14 jours à 5 mg deux fois par jour. La réponse plaquettaire, les saignements et les événements indésirables sont évalués. L'étude n'a pas encore débuté le recrutement.",
+ "interet": "L'étude donnera un premier signal d'efficacité et de tolérance d'une approche ciblant FXR dans le PTI réfractaire. Sans bras comparateur, elle servira surtout à décider d'un essai ultérieur.",
+ "profil": "Des adultes de 18 à 70 ans atteints de PTI primaire réfractaire.",
+ "inclusion": [
+  "PTI primaire réfractaire confirmé",
+  "Plaquettes < 30 × 10⁹/L ou symptômes hémorragiques",
+  "Âge de 18 à 70 ans",
+  "Consentement écrit signé"
+ ],
+ "exclusion": [
+  "Thrombopénie secondaire",
+  "Chimiothérapie, anticoagulants ou autres médicaments modifiant les plaquettes dans les 6 mois précédents",
+  "Infection par le VIH, le VHB ou le VHC",
+  "Cancer",
+  "Pathologie grave (angor instable, insuffisance cardiaque ou hépatique, hypertension non contrôlée, arythmie)",
+  "Grossesse ou allaitement"
+ ],
+ "bras": [
+  {
+   "nom": "Acide obéticholique",
+   "traitement": "Acide obéticholique 5 mg par voie orale, 2 fois par jour pendant 14 jours"
+  }
+ ],
+ "duree": "6 semaines",
+ "critere": "Réponse globale (selon la numération plaquettaire) à 6 semaines",
+ "relu": "2026-12-07"
+}

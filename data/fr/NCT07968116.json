@@ -1,0 +1,41 @@
+{
+ "h": "241dcaca947f",
+ "date": "2026-12-07",
+ "titre": "WD-890 en comprimés contre placebo dans le lupus systémique actif (phase 2)",
+ "question": "Le WD-890 oral est-il efficace et bien toléré chez des adultes atteints de lupus systémique actif ?",
+ "contexte": "Le lupus érythémateux systémique (LES) est une maladie auto-immune hétérogène, dont la prise en charge repose sur l'hydroxychloroquine, les corticoïdes et les immunosuppresseurs. Le bélimumab, l'anifrolumab et, dans la néphrite lupique, le voclosporine ou l'obinutuzumab ont élargi l'arsenal, mais une proportion importante de patients garde une maladie active et reçoit trop de corticoïdes.\n\nLe signal de l'interféron de type I joue un rôle central dans le LES. Les critères d'exclusion citent les inhibiteurs de TYK2 comme exposition antérieure interdite, ce qui laisse penser que le WD-890 appartient à cette classe ; le registre ne le précise pas. Cet essai de phase 2 randomisé, en double insu contre placebo, est promu par la société chinoise Zhejiang Wenda Pharma Technology. Il prévoit 100 patients répartis entre deux schémas de WD-890 (6 mg deux fois par jour ou 12 mg une fois par jour) et un placebo, en plus du traitement de fond stable. Le critère principal est la réponse SRI-4 à 32 semaines.",
+ "interet": "Si l'efficacité et la tolérance sont confirmées, une nouvelle option orale ciblée pourrait compléter les biothérapies injectables dans le LES. Le résultat de phase 2 guidera le choix de la dose pour une phase 3.",
+ "profil": "Des adultes de 18 à 75 ans atteints de lupus systémique actif malgré un traitement de fond stable.",
+ "inclusion": [
+  "Âge de 18 à 75 ans, consentement écrit",
+  "LES diagnostiqué depuis ≥ 24 semaines, critères SLICC",
+  "ANA ≥ 1:80, anti-ADN natif ou anti-Sm positif",
+  "SLEDAI-2K ≥ 6 dont ≥ 4 pour les atteintes articulaires ou cutanées",
+  "Traitement de fond stable (un seul immunosuppresseur ou antipaludéen), corticoïdes ≤ 30 mg/j possibles"
+ ],
+ "exclusion": [
+  "Lupus induit par un médicament, autre maladie auto-immune ou syndrome de chevauchement",
+  "Atteinte neuropsychiatrique active ou néphrite lupique active sévère (classe III ou IV)",
+  "Plus d'un immunosuppresseur",
+  "Exposition antérieure aux inhibiteurs de TYK2, à l'anifrolumab ou à l'ustékinumab",
+  "Cancer dans les 5 dernières années, insuffisance cardiaque NYHA III-IV, infection active",
+  "Anomalies biologiques : ALAT/ASAT > 2 N, DFGe < 45 mL/min, plaquettes < 50 G/L, hémoglobine < 8 g/dL"
+ ],
+ "bras": [
+  {
+   "nom": "WD-890 6 mg deux fois par jour",
+   "traitement": "WD-890 comprimés, 6 mg 2 fois par jour"
+  },
+  {
+   "nom": "WD-890 12 mg une fois par jour",
+   "traitement": "WD-890 comprimés, 12 mg 1 fois par jour"
+  },
+  {
+   "nom": "Placebo",
+   "traitement": "Placebo en comprimés"
+  }
+ ],
+ "duree": "Non précisée (critère principal à 32 semaines)",
+ "critere": "Proportion de patients répondeurs SRI-4 à la semaine 32",
+ "relu": "2026-12-07"
+}

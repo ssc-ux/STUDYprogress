@@ -1,0 +1,35 @@
+{
+ "h": "7cba823724a7",
+ "date": "2026-12-07",
+ "titre": "Granules de Huaiqihuang et équilibre lymphocytaire dans le lupus systémique actif",
+ "question": "Les granules de Huaiqihuang, associés au traitement conventionnel, augmentent-ils la proportion de lymphocytes T régulateurs dans le lupus systémique actif ?",
+ "contexte": "Dans le lupus érythémateux systémique (LES), le déséquilibre entre lymphocytes T effecteurs et lymphocytes T régulateurs (Treg) contribue à la perte de tolérance et aux poussées. Le traitement conventionnel associe hydroxychloroquine, corticoïdes et immunosuppresseurs, au prix d'effets indésirables cumulatifs, notamment infectieux.\n\nLes granules de Huaiqihuang sont un extrait de plantes utilisé en médecine traditionnelle chinoise, issu de Trametes robiniophila, Lycium barbarum et Polygonatum. Des travaux, surtout chinois, lui attribuent un effet immunomodulateur et l'ont utilisé en néphrologie, notamment dans les glomérulopathies. Les données solides dans le LES manquent. Cet essai monocentrique, promu par le Mianyang Central Hospital en Chine, randomise 120 femmes de 18 à 65 ans ayant un LES actif (SLEDAI ≥ 4) entre des granules de Huaiqihuang et un placebo d'aspect identique, en plus du traitement conventionnel. Le critère principal est la variation de la proportion de Treg à 12 et 24 semaines, avec une analyse mécanistique des sous-populations lymphocytaires. Le registre ne précise pas la posologie.",
+ "interet": "L'étude cherche à documenter un effet immunologique mesurable de cet extrait dans le LES. Elle ne permettra pas de conclure sur l'efficacité clinique, mais pourrait fonder un essai plus large.",
+ "profil": "Des femmes de 18 à 65 ans atteintes de lupus systémique actif.",
+ "inclusion": [
+  "Critères de classification EULAR/ACR 2019 du LES",
+  "Femme de 18 à 65 ans",
+  "SLEDAI-2000 ≥ 4",
+  "Consentement écrit signé"
+ ],
+ "exclusion": [
+  "Insuffisance cardiaque, hépatique ou rénale sévère",
+  "Infection active ou tumeur maligne",
+  "Grossesse ou allaitement",
+  "Cyclophosphamide ou rituximab dans le dernier mois",
+  "Allergie à un composant des granules de Huaiqihuang"
+ ],
+ "bras": [
+  {
+   "nom": "Huaiqihuang",
+   "traitement": "Granules de Huaiqihuang (posologie non précisée) + traitement conventionnel du lupus"
+  },
+  {
+   "nom": "Placebo",
+   "traitement": "Granules placebo identiques + traitement conventionnel du lupus"
+  }
+ ],
+ "duree": "24 semaines",
+ "critere": "Variation de la proportion de lymphocytes T régulateurs (Treg) à l'inclusion, 12 et 24 semaines après randomisation",
+ "relu": "2026-12-07"
+}

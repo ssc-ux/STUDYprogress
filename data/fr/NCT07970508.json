@@ -1,0 +1,30 @@
+{
+ "h": "4118a0a5562c",
+ "date": "2026-12-07",
+ "titre": "Validation du score HAS-GCA pour le diagnostic de la maladie de Horton",
+ "question": "Le score HAS-GCA, fondé sur l'échographie des artères temporales et axillaires, permet-il d'affirmer ou d'exclure une maladie de Horton, et un faible score clinique SGCAPS suffit-il à l'écarter ?",
+ "contexte": "L'artérite à cellules géantes (ACG, maladie de Horton) est la vascularite la plus fréquente chez le sujet de plus de 50 ans. Elle expose à un risque de cécité, ce qui impose un diagnostic rapide et une corticothérapie précoce. Le diagnostic repose sur l'association de signes cliniques, de marqueurs inflammatoires et d'une imagerie ou d'une biopsie de l'artère temporale.\n\nL'échographie des artères temporales et axillaires est désormais recommandée en première intention, notamment dans les filières d'accès rapide (fast-track). Plusieurs outils combinent clinique et échographie pour estimer la probabilité de la maladie, dont le score de probabilité de Southend (SGCAPS) et le score HAS-GCA, qui intègre le nombre de signes du halo.\n\nCette étude de cohorte observationnelle, promue par l'UMC de Groningue, inclut des patients consécutifs avec une suspicion d'ACG récente, adressés en filière rapide. Le SGCAPS, le nombre de halos et le score HAS-GCA sont calculés au diagnostic, sans modifier la décision des cliniciens. Le diagnostic final à 6 mois sert de référence. Environ 650 patients sont prévus dans 24 centres de 14 pays, dont le CHU de Dijon pour la France.",
+ "interet": "Si le score est validé, il pourrait aider à confirmer ou écarter une ACG dès la première consultation, limitant les biopsies et les corticothérapies inutiles. Un faible SGCAPS seul pourrait suffire à exclure la maladie dans certains cas.",
+ "profil": "Des adultes de 50 ans et plus avec une suspicion d'artérite à cellules géantes récente.",
+ "inclusion": [
+  "Suspicion d'ACG de survenue récente",
+  "Âge ≥ 50 ans",
+  "Capacité et accord pour donner un consentement écrit"
+ ],
+ "exclusion": [
+  "Diagnostic antérieur d'ACG",
+  "Biopsie d'artère temporale antérieure",
+  "Prednisolone (ou équivalent) > 7,5 mg/j pendant ≥ 72 h pour suspicion d'ACG avant l'évaluation",
+  "Prednisolone > 7,5 mg/j pour une autre maladie dans les 4 semaines précédentes",
+  "Traitement antérieur par inhibiteur de point de contrôle immunitaire"
+ ],
+ "bras": [
+  {
+   "nom": "Cohorte de suspicion d'ACG récente",
+   "traitement": "Patients consécutifs adressés en filière rapide : évaluation clinique et échographie des artères temporales et axillaires, calcul du SGCAPS, du nombre de halos et du score HAS-GCA ; décisions de prise en charge laissées aux cliniciens"
+  }
+ ],
+ "duree": "6 mois par patient (diagnostic final de référence)",
+ "critere": "Taux de classement erroné par le score HAS-GCA (faible ou forte probabilité) et capacité d'un faible SGCAPS seul à exclure l'ACG, par rapport au diagnostic clinique final à 6 mois",
+ "relu": "2026-12-07"
+}

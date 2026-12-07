@@ -1,0 +1,32 @@
+{
+ "h": "bb1a6feaab27",
+ "date": "2026-12-07",
+ "titre": "Dépistage de l'amylose cardiaque à TTR à partir des manifestations ostéo-articulaires",
+ "question": "Une stratégie de dépistage en deux étapes, déclenchée par des manifestations rhumatologiques, orthopédiques ou ORL, permet-elle de détecter des amyloses cardiaques à transthyrétine chez les patients de 50 ans et plus ?",
+ "contexte": "L'amylose cardiaque à transthyrétine (ATTR-CM) touche surtout les sujets âgés et reste largement sous-diagnostiquée. Le délai diagnostique moyen dépasse cinq ans, et le traitement est souvent débuté à un stade où son bénéfice est moindre, malgré l'essor de l'imagerie cardiaque non invasive (scintigraphie osseuse) et la disponibilité de traitements modifiant la maladie.\n\nL'amylose à transthyrétine peut se manifester des années avant les symptômes cardiaques par des atteintes extracardiaques, notamment ostéo-articulaires : syndrome du canal carpien, rupture spontanée de tendon, canal lombaire étroit, arthrose sévère. Ces situations sont fréquemment vues en rhumatologie et en orthopédie, et constituent une occasion de dépistage précoce encore peu exploitée.\n\nCHAMELEON est une étude diagnostique prospective, multicentrique et observationnelle, promue par la Heart's Foundation (directeur de l'étude : Thibaud Damy, hôpital Henri-Mondor). Elle teste un parcours en deux temps chez les patients de 50 ans et plus ayant un antécédent ou un symptôme évocateur : un questionnaire standardisé (score R'EPOF), puis, si le score est d'au moins 3, un bilan cardiologique (examen clinique, ECG, biomarqueurs cardiaques, échocardiographie transthoracique). Si le score combiné R'EPOF et cardiologique atteint 5 ou plus, des examens complémentaires (scintigraphie osseuse, recherche de gammapathie monoclonale) peuvent être réalisés dans le cadre des soins courants. L'étude prévoit d'inclure environ 1 564 participants dans 32 centres français.",
+ "interet": "L'étude évaluera le rendement diagnostique d'un parcours simple, utilisable par les rhumatologues, orthopédistes et ORL. S'il est confirmé, il pourrait raccourcir le délai diagnostique de l'amylose cardiaque et favoriser un adressage plus précoce au cardiologue.",
+ "profil": "Des adultes de 50 ans et plus ayant des manifestations rhumatologiques, orthopédiques ou ORL évocatrices d'une amylose à transthyrétine.",
+ "inclusion": [
+  "Âge ≥ 50 ans",
+  "Consultant dans un centre participant (campagne de dépistage ou soins courants)",
+  "Au moins un antécédent ou symptôme évocateur d'amylose (canal carpien, maladie de Dupuytren, canal lombaire étroit, rupture de tendon, surdité, selon la fiche R'EPOF)",
+  "Consentement écrit possible",
+  "Affilié à la sécurité sociale française"
+ ],
+ "exclusion": [
+  "Âge < 50 ans",
+  "Amylose cardiaque déjà confirmée et traitée",
+  "Refus de participer",
+  "Personne sous tutelle ou curatelle",
+  "Incapacité à remplir les questionnaires de l'étude"
+ ],
+ "bras": [
+  {
+   "nom": "Cohorte unique (suspicion d'amylose)",
+   "traitement": "Parcours de dépistage en deux étapes : score R'EPOF, puis bilan cardiologique si score ≥ 3, puis examens complémentaires (scintigraphie osseuse, recherche de gammapathie) si score combiné ≥ 5"
+  }
+ ],
+ "duree": "Jusqu'à 7 mois après l'inclusion",
+ "critere": "Rendement diagnostique du parcours : proportion de participants avec une amylose cardiaque à transthyrétine confirmée parmi tous les inclus, jusqu'à 7 mois",
+ "relu": "2026-12-07"
+}

@@ -1,0 +1,36 @@
+{
+ "h": "b5002709fae0",
+ "date": "2026-12-07",
+ "titre": "Mitoxantrone liposomale, étoposide et méthylprednisolone dans le LHH associé à l'EBV de l'adulte",
+ "question": "L'association de mitoxantrone liposomale, d'étoposide et de méthylprednisolone permet-elle d'obtenir une réponse chez des adultes atteints de lymphohistiocytose hémophagocytaire associée à l'EBV ?",
+ "contexte": "La lymphohistiocytose hémophagocytaire (LHH) est un syndrome d'hyperactivation immunitaire potentiellement mortel, avec fièvre, cytopénies, hyperferritinémie, organomégalie et défaillances d'organes. Chez l'adulte, elle est le plus souvent secondaire, et l'infection par le virus d'Epstein-Barr (EBV) en est une cause majeure, en particulier en Asie, avec un pronostic sévère.\n\nLe traitement de référence repose sur l'étoposide et la dexaméthasone (protocole HLH-94/2004), parfois associés à la ciclosporine ou au ruxolitinib. Les formes associées à l'EBV, notamment rechutantes ou réfractaires, répondent souvent mal et nécessitent fréquemment une allogreffe de cellules souches.\n\nLa mitoxantrone liposomale est une formulation d'un anthracènedione, à toxicité cardiaque potentiellement moindre et à meilleure diffusion tissulaire que la forme conventionnelle. Cette étude de phase 3 à bras unique, promue par l'hôpital Beijing Anzhen, évalue son association à l'étoposide et à la méthylprednisolone (schéma MEP) chez 44 adultes de 18 à 70 ans, avec une LHH associée à l'EBV nouvellement diagnostiquée, en rechute ou réfractaire. Aucun comparateur n'est prévu, ce qui limite l'interprétation de l'efficacité.",
+ "interet": "L'étude pourrait documenter l'activité d'un nouveau schéma dans une forme grave et difficile à traiter de LHH, ainsi que la proportion de patients qui peuvent ensuite être greffés. Étant non comparative, elle ne changera pas à elle seule la pratique.",
+ "profil": "Des adultes de 18 à 70 ans atteints de LHH associée à l'EBV, nouvellement diagnostiquée, en rechute ou réfractaire.",
+ "inclusion": [
+  "Âge de 18 à 70 ans",
+  "LHH associée à l'EBV selon les critères HLH-2004, avec EBV-ADN sanguin positif ou EBER tissulaire positif",
+  "Forme nouvellement diagnostiquée, en rechute ou réfractaire",
+  "ECOG de 0 à 2",
+  "Fonctions hépatique et rénale adéquates (transaminases ≤ 2,5 N, bilirubine ≤ 1,5 N, créatinine ≤ 1,5 N, avec seuils relevés en cas d'infiltration hépatique)",
+  "Espérance de vie > 1 mois",
+  "Consentement écrit"
+ ],
+ "exclusion": [
+  "Traitement antérieur par mitoxantrone ou mitoxantrone liposomale",
+  "Dose cumulée d'anthracyclines > 360 mg/m² (équivalent doxorubicine)",
+  "Traitement antinéoplasique ou expérimental dans les 4 semaines précédentes",
+  "Hypersensibilité connue à l'un des médicaments",
+  "Atteinte cardiaque : QTc > 480 ms, bloc de branche gauche complet, BAV 2-3, NYHA III-IV, FEVG < 50 %, infarctus ou angor instable récent",
+  "Autre cancer, infection active non contrôlée, VIH, hépatite B ou C active",
+  "Grossesse, allaitement ou absence de contraception"
+ ],
+ "bras": [
+  {
+   "nom": "Schéma MEP (bras unique)",
+   "traitement": "Mitoxantrone liposomale, étoposide et méthylprednisolone (doses non précisées), 2 à 4 cycles de 21 jours"
+  }
+ ],
+ "duree": "Traitement de 2 à 4 cycles de 21 jours, puis suivi jusqu'à 2 ans",
+ "critere": "Taux de réponse objective (complète ou partielle), de la première dose à la visite de fin de traitement, jusqu'à 12 semaines",
+ "relu": "2026-12-07"
+}

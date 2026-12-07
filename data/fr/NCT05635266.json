@@ -1,0 +1,38 @@
+{
+ "h": "3a74bedb62ae",
+ "date": "2026-12-07",
+ "titre": "Biobanque de prélèvements annotés pour la recherche sur de nombreuses maladies",
+ "question": "Peut-on constituer une biobanque de prélèvements sanguins annotés, issus de patients et de témoins, utilisable par des chercheurs agréés ?",
+ "contexte": "La recherche translationnelle en maladies auto-immunes, inflammatoires, neurologiques ou cancéreuses dépend de l'accès à des échantillons biologiques de qualité, associés à des données cliniques fiables. Les chercheurs académiques et industriels peinent souvent à obtenir des prélèvements bien caractérisés, en particulier pour les maladies rares ou les groupes de comparaison sains.\n\nCette étude observationnelle, promue par la société américaine Sanguine Biosciences sur un seul site, ne teste aucun traitement. Elle collecte, conserve et distribue des échantillons annotés (prélèvements sanguins et données médicales associées) à des projets de recherche approuvés par des comités institutionnels.\n\nLa liste des maladies couvertes est très large : lupus, sclérodermie, vascularite, maladie de Behçet, spondylarthrite, myasthénie, sclérose en plaques, psoriasis, maladie de Crohn, mais aussi diabète, cancers ou maladies neurodégénératives. Trois groupes sont constitués : personnes avec une maladie ciblée, personnes avec une affection d'exception et témoins.\n\nLe recrutement est prévu pour 20 000 participants âgés de 18 à 85 ans. Le diagnostic doit être confirmable dans le dossier médical ou par un autre moyen de vérification, y compris l'auto-déclaration.",
+ "interet": "L'étude ne change pas la pratique. Elle alimente la recherche en fournissant des échantillons annotés à d'autres projets, notamment sur les maladies auto-immunes.",
+ "profil": "Des adultes de 18 à 85 ans, avec ou sans maladie chronique, acceptant un prélèvement sanguin pour la recherche.",
+ "inclusion": [
+  "Âge de 18 à 85 ans",
+  "Diagnostic confirmable dans le dossier médical ou par auto-déclaration si une maladie est rapportée",
+  "Consentement éclairé écrit, avec autorisation de divulgation des données de santé"
+ ],
+ "exclusion": [
+  "Âge inférieur à 18 ans ou supérieur à 85 ans",
+  "Produit sanguin reçu dans les 30 jours avant le prélèvement",
+  "Médicament expérimental reçu dans les 30 jours avant le prélèvement",
+  "Affection augmentant le risque de la prise de sang",
+  "Don de sang dans les 2 mois précédents"
+ ],
+ "bras": [
+  {
+   "nom": "Groupe maladie ciblée",
+   "traitement": "Prélèvement d'échantillons biologiques et recueil de données cliniques"
+  },
+  {
+   "nom": "Groupe affection d'exception",
+   "traitement": "Même prélèvement et même recueil de données"
+  },
+  {
+   "nom": "Groupe témoin",
+   "traitement": "Même prélèvement et même recueil de données"
+  }
+ ],
+ "duree": "Non précisé (critère évalué sur 10 ans ; fin d'étude prévue en mai 2027)",
+ "critere": "Collecte de prélèvements biologiques et de données cliniques (sur 10 ans)",
+ "relu": "2026-12-07"
+}
