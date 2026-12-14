@@ -1,0 +1,30 @@
+{
+ "h": "26c837d22f6d",
+ "date": "2026-12-14",
+ "titre": "Dépistage de l'amylose cardiaque à TTR par échographie assistée par IA lors d'une chirurgie du canal carpien",
+ "question": "Chez les patients opérés d'un syndrome du canal carpien, quelle est la fréquence des dépôts amyloïdes dans le ligament et sont-ils associés à des signes d'atteinte cardiaque à l'échographie, y compris analysée par intelligence artificielle ?",
+ "contexte": "L'amylose cardiaque à transthyrétine (ATTR-CM) est une cardiomyopathie infiltrative progressive, due au dépôt de fibrilles de transthyrétine dans le myocarde. Elle est souvent sous-diagnostiquée et reconnue à un stade avancé, alors que des traitements modifiant la maladie existent désormais, comme le tafamidis.\n\nLe syndrome du canal carpien (SCC) est une manifestation extracardiaque reconnue de l'amylose à transthyrétine et peut précéder de plusieurs années l'atteinte cardiaque. La chirurgie de libération du canal carpien offre donc une occasion de dépistage, car un fragment du ligament transverse du carpe est prélevé. Cette étude pilote prospective, menée dans deux centres polonais et promue par l'Université de médecine de Poznań (collaboration de Bayer), inclut 200 patients de 50 ans ou plus opérés d'un SCC. Le prélèvement est examiné après coloration au rouge Congo ; les échantillons positifs sont typés. Les patients ont aussi un ECG, un dosage de NT-proBNP, de troponine I et de créatinine, et une échocardiographie. Les images sont analysées par un expert et par le logiciel d'IA Us2.ai. Les patients suspects sont orientés vers un bilan diagnostique complémentaire. L'étude explore enfin un modèle prédictif non invasif combinant paramètres échographiques et biomarqueurs.",
+ "interet": "L'étude pourrait aider à construire une filière de dépistage de l'ATTR-CM reliant chirurgie de la main et cardiologie. L'échographie assistée par IA pourrait faciliter un diagnostic plus précoce, avant l'insuffisance cardiaque installée.",
+ "profil": "Des adultes de 50 ans ou plus opérés d'un syndrome du canal carpien, sans amylose systémique connue.",
+ "inclusion": [
+  "Âge ≥ 50 ans",
+  "Syndrome du canal carpien unilatéral ou bilatéral",
+  "Indication de traitement chirurgical du canal carpien",
+  "Consentement éclairé"
+ ],
+ "exclusion": [
+  "Amylose systémique déjà diagnostiquée",
+  "Maladie inflammatoire ou auto-immune active de la main pouvant expliquer seule le SCC",
+  "Prélèvement tissulaire de qualité insuffisante pour l'histologie",
+  "Absence de consentement"
+ ],
+ "bras": [
+  {
+   "nom": "Patients opérés d'un syndrome du canal carpien",
+   "traitement": "Biopsie du ligament transverse du carpe (rouge Congo), ECG, biomarqueurs cardiaques, échocardiographie conventionnelle et assistée par IA"
+  }
+ ],
+ "duree": "Une évaluation, avec analyse échographique dans les 3 mois suivant la chirurgie",
+ "critere": "Prévalence des dépôts amyloïdes dans le ligament transverse du carpe à l'inclusion, et association entre ces dépôts et les marqueurs échographiques d'atteinte cardiaque dans les 3 mois après la chirurgie",
+ "relu": "2026-12-14"
+}

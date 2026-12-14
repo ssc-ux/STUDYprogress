@@ -1,0 +1,33 @@
+{
+ "h": "a342514c595e",
+ "date": "2026-12-14",
+ "titre": "Atteinte des artères supra-aortiques et hypertension dans l'artérite de Takayasu",
+ "question": "Chez les patients ayant une artérite de Takayasu, l'atteinte des artères issues de la crosse aortique est-elle associée à l'hypertension artérielle ?",
+ "contexte": "L'artérite de Takayasu (AT) est une vascularite rare des grands vaisseaux qui touche l'aorte et ses branches, surtout chez les femmes jeunes. L'hypertension artérielle y est fréquente et sa cause est classiquement attribuée à une sténose de l'aorte descendante ou abdominale, à une sténose des artères rénales ou à une insuffisance aortique.\n\nLe rôle des sténoses des troncs supra-aortiques (carotides, tronc brachio-céphalique) dans l'hypertension est mal connu. Une atteinte de ces territoires pourrait modifier la perfusion cérébrale et les barorécepteurs, et fausser la mesure de la pression au bras, mais ce mécanisme reste une hypothèse.\n\nCette étude rétrospective cas-témoins, menée au Peking Union Medical College Hospital, a revu les dossiers de 1 139 patients suivis entre janvier 2008 et juillet 2024. Après exclusion des patients ayant une cause vasculaire majeure ou secondaire d'hypertension, 173 patients ont été retenus : 53 avec hypertension et 120 sans. L'atteinte supra-aortique a été évaluée sur les dossiers et l'imagerie vasculaire. Aucune intervention n'a été administrée. Le registre ne fournit pas de résultats chiffrés.",
+ "interet": "Si l'atteinte supra-aortique est associée à l'hypertension, elle pourrait être un facteur sous-estimé à rechercher à l'imagerie dans l'AT. Cela pourrait guider la surveillance tensionnelle, avec les limites d'une étude rétrospective monocentrique.",
+ "profil": "Des patients atteints d'artérite de Takayasu, sans cause vasculaire majeure ou secondaire d'hypertension, avec ou sans hypertension.",
+ "inclusion": [
+  "Artérite de Takayasu selon les critères ACR 1990"
+ ],
+ "exclusion": [
+  "Cause secondaire d'hypertension sans lien avec l'AT (insuffisance rénale chronique, hypertension endocrinienne, autre)",
+  "Sténose ou occlusion modérée à sévère de l'aorte thoracique descendante ou abdominale",
+  "Sténose modérée à sévère d'une artère rénale",
+  "Insuffisance aortique sévère",
+  "Pontage antérieur des artères supra-aortiques",
+  "Anévrisme supra-aortique thrombosé"
+ ],
+ "bras": [
+  {
+   "nom": "AT avec hypertension (n = 53)",
+   "traitement": "Aucune intervention ; analyse rétrospective de l'atteinte supra-aortique"
+  },
+  {
+   "nom": "AT sans hypertension (n = 120)",
+   "traitement": "Aucune intervention ; mêmes critères, analyse rétrospective de l'atteinte supra-aortique"
+  }
+ ],
+ "duree": "Analyse rétrospective de dossiers (2008-2024), sans suivi prospectif",
+ "critere": "Statut hypertensif des patients lors de l'hospitalisation index (2008-2024), en lien avec l'atteinte supra-aortique",
+ "relu": "2026-12-14"
+}

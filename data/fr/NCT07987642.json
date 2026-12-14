@@ -1,0 +1,40 @@
+{
+ "h": "477ab8612d53",
+ "date": "2026-12-14",
+ "titre": "Sutimlimab contre placebo dans le purpura thrombopénique immunologique chronique",
+ "question": "Le sutimlimab induit-il une réponse plaquettaire durable plus souvent que le placebo chez des adultes atteints de PTI chronique ?",
+ "contexte": "Le purpura thrombopénique immunologique (PTI) primaire est une maladie auto-immune caractérisée par une thrombopénie isolée due à une destruction accrue et à une production insuffisante de plaquettes. Les corticoïdes, les immunoglobulines intraveineuses, le rituximab, les agonistes du récepteur de la thrombopoïétine et la splénectomie sont les options usuelles. Une partie des patients reste en échec ou perd la réponse, ce qui justifie de nouvelles cibles.\n\nLe sutimlimab est un anticorps monoclonal dirigé contre C1s, qui inhibe la voie classique du complément ; il est utilisé dans la maladie des agglutinines froides. Dans le PTI, la voie classique du complément participe à la destruction des plaquettes sensibilisées par des auto-anticorps, ce qui fonde son évaluation. Cette étude pivot de phase 3, randomisée en quadruple aveugle contre placebo, inclut des adultes atteints de PTI chronique (durée supérieure à 12 mois) avec réponse insuffisante aux traitements antérieurs. Le sutimlimab ou le placebo est administré par voie intraveineuse jusqu'à 24 semaines, suivi d'une période d'extension en ouvert de 28 semaines puis d'un suivi. Le critère principal est la réponse plaquettaire durable. L'étude est promue par Recordati.",
+ "interet": "Si elle est positive, l'étude pourrait ajouter un inhibiteur du complément aux options du PTI chronique réfractaire. Elle précisera aussi l'usage de traitements de secours, les saignements et la qualité de vie.",
+ "profil": "Des adultes atteints de PTI primaire chronique (plus de 12 mois) avec réponse insuffisante aux traitements antérieurs.",
+ "inclusion": [
+  "Âge de 18 ans ou plus",
+  "PTI primaire confirmé, évoluant depuis plus de 12 mois",
+  "Poids de 39 kg ou plus",
+  "Paramètres biologiques adéquats",
+  "Indice de performance ECOG ≤ 2",
+  "Consentement éclairé documenté"
+ ],
+ "exclusion": [
+  "PTI secondaire connu",
+  "Trouble de la coagulation ou autre thrombopénie cliniquement significatifs",
+  "Lupus ou autre maladie auto-immune cliniquement active",
+  "Hémopathie lymphoprolifératrice ou cancer actif",
+  "Événement thrombotique ou embolique dans l'année précédant la randomisation",
+  "Infection active cliniquement pertinente, dont VHB, VHC ou VIH",
+  "Autres traitements du PTI ou immunosuppresseurs sans délai de sevrage suffisant (corticoïdes stables et agonistes du récepteur de la TPO permis)",
+  "Transfusion ou plasmaphérèse dans les 14 jours avant la randomisation"
+ ],
+ "bras": [
+  {
+   "nom": "Sutimlimab",
+   "traitement": "Sutimlimab par voie intraveineuse (dose et rythme non précisés), jusqu'à 24 semaines en double aveugle puis 28 semaines en ouvert"
+  },
+  {
+   "nom": "Placebo",
+   "traitement": "Placebo pendant 24 semaines en double aveugle, puis période d'extension en ouvert de 28 semaines"
+  }
+ ],
+ "duree": "24 semaines en double aveugle, 28 semaines en ouvert, puis suivi (durée totale non précisée)",
+ "critere": "Réponse plaquettaire durable pendant les 12 dernières semaines de la période de 24 semaines en double aveugle (et pendant les 16 dernières semaines de l'extension en ouvert).",
+ "relu": "2026-12-14"
+}

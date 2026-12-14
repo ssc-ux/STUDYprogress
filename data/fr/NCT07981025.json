@@ -1,0 +1,37 @@
+{
+ "h": "c377501827a5",
+ "date": "2026-12-14",
+ "titre": "Extension ouverte du goflikicept et de l'olokizumab dans la maladie de Still",
+ "question": "Quelle est la tolérance à long terme du goflikicept et de l'olokizumab chez des adultes atteints de maladie de Still ayant terminé l'étude pivot ?",
+ "contexte": "La maladie de Still de l'adulte et la forme systémique de l'arthrite juvénile sont des maladies auto-inflammatoires dans lesquelles l'interleukine 1 et l'interleukine 6 jouent un rôle central. Les corticoïdes, le méthotrexate et les biothérapies ciblant l'IL-1 (anakinra, canakinumab) ou l'IL-6 (tocilizumab) sont utilisés, mais certains patients restent en échec ou rechutent à la décroissance du traitement.\n\nLe goflikicept est un inhibiteur de l'interleukine 1. L'olokizumab est un anticorps monoclonal dirigé contre l'interleukine 6, déjà évalué dans la polyarthrite rhumatoïde. Cette étude est la prolongation en ouvert de l'essai pivot CL04018375, randomisé en double aveugle contre placebo. Elle inclut les participants qui ont achevé la période de traitement de 16 à 36 semaines de l'étude principale. Le goflikicept est administré à 160 mg toutes les 2 semaines pendant 24 semaines puis à 80 mg toutes les 2 semaines pendant 80 semaines de décroissance. L'olokizumab est administré à 64 mg toutes les 2 semaines puis toutes les 4 semaines. Une période de suivi de sécurité puis de surveillance des rechutes est prévue, pour une participation d'au moins 198 semaines. L'étude est promue par R-Pharm.",
+ "interet": "L'étude documentera la tolérance à long terme de deux inhibiteurs de cytokines dans la maladie de Still. Elle explorera aussi la possibilité d'espacer les doses sans rechute. Elle ne comporte pas de groupe comparateur.",
+ "profil": "Des adultes atteints de maladie de Still ayant terminé la période de traitement de l'étude pivot CL04018375.",
+ "inclusion": [
+  "Période de traitement de 16 à 36 semaines de l'étude principale CL04018375 terminée avec succès",
+  "Consentement éclairé signé",
+  "Capacité et volonté de se rendre à toutes les visites prévues",
+  "Respect des exigences du protocole selon l'investigateur"
+ ],
+ "exclusion": [
+  "Refus ou incapacité de suivre les procédures du protocole",
+  "Événement médical significatif dans l'étude principale justifiant l'exclusion",
+  "Grossesse, allaitement ou projet de grossesse",
+  "Contraception hautement efficace refusée (femmes en âge de procréer et hommes sexuellement actifs)",
+  "Vaccin vivant atténué nécessaire pendant l'étude ou dans les 3 mois suivant l'arrêt",
+  "Participation à une autre étude ou médicament expérimental dans les 4 semaines ou 5 demi-vies avant la sélection",
+  "Autre affection ou anomalie biologique augmentant le risque selon l'investigateur"
+ ],
+ "bras": [
+  {
+   "nom": "Goflikicept",
+   "traitement": "160 mg par voie sous-cutanée toutes les 2 semaines pendant 24 semaines, puis 80 mg toutes les 2 semaines pendant 80 semaines de décroissance"
+  },
+  {
+   "nom": "Olokizumab",
+   "traitement": "64 mg par voie sous-cutanée toutes les 2 semaines pendant 24 semaines, puis 64 mg toutes les 4 semaines pendant 80 semaines de décroissance"
+  }
+ ],
+ "duree": "Au moins 198 semaines, jusqu'à 348 semaines en cas de rechute",
+ "critere": "Fréquence, gravité, nature et issue des événements indésirables, dont les événements graves et d'intérêt particulier, jusqu'à la semaine 184 (goflikicept) ou 198 (olokizumab).",
+ "relu": "2026-12-14"
+}

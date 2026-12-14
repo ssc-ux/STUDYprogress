@@ -1,0 +1,33 @@
+{
+ "h": "0e6c43d08e1f",
+ "date": "2026-12-14",
+ "titre": "Exercices ludiques avec capteur Leap Motion pour la rééducation de la main dans la sclérodermie systémique",
+ "question": "Des jeux de rééducation assistés par capteur Leap Motion améliorent-ils la mobilité de la main davantage qu'un programme d'exercices traditionnel dans la sclérodermie systémique ?",
+ "contexte": "La sclérodermie systémique (ScS) est une connectivite fibrosante qui touche très fréquemment les mains : fibrose cutanée, rétractions des doigts, perte de mobilité et de force, avec un retentissement fonctionnel important sur les activités quotidiennes. Les traitements médicamenteux ne corrigent pas toujours ces séquelles, et la rééducation de la main fait partie de la prise en charge.\n\nL'adhésion aux programmes d'exercices est cependant souvent limitée par la monotonie et le manque de retour d'information. La ludification (jeux vidéo thérapeutiques) est une piste pour motiver les patients et guider l'exécution des mouvements.\n\nCe projet, promu par l'Université d'Istanbul, vise à développer des jeux de rééducation utilisant le capteur Leap Motion, qui suit les mouvements des mains sans contact. Les jeux donnent un retour en temps réel et une évaluation thérapeutique. Dans cet essai randomisé, évalué en simple insu, 26 patients sont répartis entre ces exercices et un programme traditionnel (étirements, renforcement, exercices fonctionnels), à raison de deux séances par semaine pendant 8 semaines. Le critère principal est la mobilité de la main évaluée par le score mHAMIS. L'étude est terminée ; aucun résultat n'est disponible dans le registre.",
+ "interet": "Les résultats pourraient montrer si une rééducation ludique et guidée par capteur est au moins aussi efficace qu'une rééducation classique, avec un meilleur engagement des patients. L'effectif est petit et les conclusions resteront préliminaires.",
+ "profil": "Des adultes de 18 à 55 ans atteints de sclérodermie systémique, suivis en rééducation de la main.",
+ "inclusion": [
+  "Âge de 18 à 55 ans, sclérodermie systémique",
+  "Capacité à s'adapter aux exercices",
+  "Absence de maladie cardiaque ou orthopédique diagnostiquée empêchant les évaluations"
+ ],
+ "exclusion": [
+  "ScS à début juvénile",
+  "Antécédent de maladie neurologique ou de traumatisme affectant la fonction de la main",
+  "Autre traitement (infiltration articulaire, chirurgie) dans les 6 mois pouvant influencer la rééducation de la main",
+  "Atteinte systémique pouvant gêner le traitement ou les activités de la vie quotidienne"
+ ],
+ "bras": [
+  {
+   "nom": "Rééducation avec Leap Motion",
+   "traitement": "Jeux assistés par capteur Leap Motion (flexion, extension, déviations du poignet, mouvements des doigts), 2 séances de 30 minutes par semaine pendant 8 semaines"
+  },
+  {
+   "nom": "Programme traditionnel",
+   "traitement": "Étirements, renforcement et exercices fonctionnels des activités quotidiennes, 2 séances par semaine pendant 8 semaines"
+  }
+ ],
+ "duree": "8 semaines",
+ "critere": "Variation du score modifié de mobilité de la main dans la sclérodermie (mHAMIS) entre l'inclusion et 8 semaines",
+ "relu": "2026-12-14"
+}

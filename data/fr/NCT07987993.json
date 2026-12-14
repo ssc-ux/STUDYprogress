@@ -1,0 +1,28 @@
+{
+ "h": "2d4b4fe310a7",
+ "date": "2026-12-14",
+ "titre": "Adhésion aux agonistes du récepteur de la thrombopoïétine et qualité de vie dans le PTI",
+ "question": "Quels facteurs présents à l'inclusion sont associés à l'adhésion aux agonistes du récepteur de la thrombopoïétine à 6 mois chez des adultes atteints de PTI primaire ?",
+ "contexte": "Le purpura thrombopénique immunologique (PTI) primaire est une maladie auto-immune caractérisée par une thrombopénie isolée et un risque hémorragique. Après les corticoïdes, les agonistes du récepteur de la thrombopoïétine (AR-TPO : romiplostim, eltrombopag, avatrombopag) sont une option majeure des PTI persistants ou chroniques.\n\nCes traitements sont pris au long cours, par voie orale avec des contraintes de prise pour certains, ou par injection sous-cutanée hebdomadaire. Leur efficacité dépend de la régularité des prises. L'adhésion, la qualité de vie liée à la santé, la fatigue et la charge financière perçue sont peu étudiées en pratique courante.\n\nTRAP-IT est une étude observationnelle prospective, nationale et multicentrique, promue par la fondation GIMEMA (Italie). Environ 150 adultes ayant un PTI primaire, sous AR-TPO ou en début de traitement, sont inclus consécutivement. Ils remplissent des questionnaires standardisés (ARMS-7 pour l'adhésion, SF-36, FACIT-Fatigue et PROFFIT pour la toxicité financière) à l'inclusion puis à 1, 2, 3, 6 et 12 mois. Les décisions thérapeutiques restent celles de la pratique courante. L'étude relie aussi adhésion et qualité de vie à la réponse plaquettaire et aux événements indésirables.",
+ "interet": "Identifier les patients à risque de mauvaise adhésion pourrait permettre un accompagnement ciblé et une meilleure utilisation des AR-TPO. L'étude apportera aussi des données de qualité de vie en situation réelle.",
+ "profil": "Des adultes atteints de PTI primaire, traités ou débutant un traitement par agoniste du récepteur de la thrombopoïétine.",
+ "inclusion": [
+  "Âge ≥ 18 ans",
+  "PTI primaire traité par AR-TPO ou en début de traitement, selon la pratique courante",
+  "Capacité et volonté de remplir les questionnaires",
+  "Consentement écrit"
+ ],
+ "exclusion": [
+  "Trouble psychiatrique ou neurologique gênant l'auto-évaluation des symptômes et de la qualité de vie",
+  "Incapacité à lire et comprendre la langue locale"
+ ],
+ "bras": [
+  {
+   "nom": "Adultes avec PTI primaire sous AR-TPO",
+   "traitement": "Cohorte unique suivie 12 mois, sans intervention imposée ; AR-TPO prescrits en pratique courante"
+  }
+ ],
+ "duree": "12 mois",
+ "critere": "Identification des facteurs à l'inclusion associés à l'adhésion aux AR-TPO à 6 mois, mesurée par le score total ARMS-7",
+ "relu": "2026-12-14"
+}

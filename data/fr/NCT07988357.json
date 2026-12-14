@@ -1,0 +1,41 @@
+{
+ "h": "90db43c88068",
+ "date": "2026-12-14",
+ "titre": "Goflikicept, piège de l'IL-1, dans la sarcoïdose cardiaque : étude mécanistique en cross-over",
+ "question": "Le goflikicept est-il bien toléré et réduit-il l'inflammation et les biomarqueurs de l'IL-1 chez des patients atteints de sarcoïdose cardiaque ?",
+ "contexte": "La sarcoïdose est une maladie inflammatoire chronique caractérisée par des granulomes qui altèrent l'architecture des organes. Le poumon est le plus souvent touché, mais l'atteinte cardiaque est particulièrement redoutable : l'inflammation granulomateuse myocardique peut entraîner des troubles du rythme ventriculaires menaçants, une insuffisance cardiaque et le décès, puis une fibrose.\n\nIl n'existe pas de traitement ciblé validé de la sarcoïdose cardiaque. Les corticoïdes et les immunosuppresseurs sont utilisés de façon empirique, avec des données limitées. Le registre décrit le goflikicept comme un piège soluble de l'interleukine 1 (« IL-1 trap »), ce qui fonde son évaluation dans une maladie où cette cytokine pourrait intervenir. Il s'agit d'une étude mécanistique de phase 2/3 en cross-over, randomisée en triple aveugle, portant sur 12 patients. Chaque patient reçoit successivement le goflikicept (160 mg en charge, puis 80 mg aux jours 7 et 14, puis toutes les 2 semaines, pendant 12 semaines) et le placebo, dans un ordre tiré au sort, avec 12 semaines de sevrage entre les deux périodes. L'étude est promue par la Virginia Commonwealth University. Elle vise à recueillir des données de tolérance et de biomarqueurs pour préparer un essai d'efficacité de phase 2.",
+ "interet": "L'étude fournira des données de tolérance et de pharmacodynamie du blocage de l'IL-1 dans la sarcoïdose cardiaque. Ses résultats serviront à dimensionner un futur essai d'efficacité. Son effectif très réduit ne permettra pas de conclure sur l'efficacité clinique.",
+ "profil": "Des adultes de 21 ans ou plus atteints de sarcoïdose cardiaque symptomatique stable, avec inflammation cardiaque visible en TEP au FDG.",
+ "inclusion": [
+  "Diagnostic clinique de sarcoïdose cardiaque (critères de la Heart Rhythm Society)",
+  "Âge de 21 ans ou plus",
+  "Sarcoïdose cardiaque symptomatique stable, avec inflammation à la TEP-FDG datant de moins de 2 mois",
+  "Pas de changement d'immunosuppresseur depuis 1 mois",
+  "Pas d'arythmie ventriculaire soutenue nécessitant un traitement depuis 1 mois",
+  "CRP ou CRP ultrasensible > 2 mg/L au dépistage",
+  "Consentement éclairé écrit"
+ ],
+ "exclusion": [
+  "Grossesse, allaitement ou contraception hautement efficace refusée",
+  "Anémie sévère (Hb < 8 g/dL)",
+  "Autre maladie inflammatoire aiguë ou chronique que la sarcoïdose",
+  "Tuberculose active ou facteurs de risque de tuberculose",
+  "Infection active ou récente (2 semaines), VIH, VHB ou VHC",
+  "Cancer actif ou chimiothérapie dans les 6 mois",
+  "Exposition antérieure au goflikicept ou hypersensibilité aux anticorps monoclonaux",
+  "Biothérapies ou immunosuppresseurs récents sans délai de sevrage suffisant, anomalies biologiques (neutrophiles < 1,5 G/L, plaquettes < 100 G/L, transaminases ≥ 3 N)"
+ ],
+ "bras": [
+  {
+   "nom": "Goflikicept puis placebo",
+   "traitement": "Goflikicept 160 mg sous-cutané à J0, puis 80 mg à J7 et J14, puis 80 mg toutes les 2 semaines (12 semaines), puis placebo selon le même schéma après un sevrage de 12 semaines"
+  },
+  {
+   "nom": "Placebo puis goflikicept",
+   "traitement": "Placebo selon le même schéma pendant 12 semaines, puis goflikicept 160 mg à J0, 80 mg à J7 et J14, puis toutes les 2 semaines (12 semaines), après un sevrage de 12 semaines"
+  }
+ ],
+ "duree": "Deux périodes de traitement de 12 semaines séparées par 12 semaines de sevrage",
+ "critere": "Variations de l'hsCRP, des cytokines circulantes (IL-1β, IL-6), de l'activité de l'IL-1 et de la captation maximale du ventricule gauche en TEP-FDG (LVSUVmax) à 6 et 12 semaines.",
+ "relu": "2026-12-14"
+}

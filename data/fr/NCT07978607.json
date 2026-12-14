@@ -1,0 +1,36 @@
+{
+ "h": "4c4c2f062e0c",
+ "date": "2026-12-14",
+ "titre": "Zigakibart chez l'enfant et l'adolescent atteints de néphropathie à IgA ou de néphrite du purpura rhumatoïde",
+ "question": "Le zigakibart réduit-il la protéinuie à 40 semaines chez des enfants atteints de néphropathie à IgA ou de néphrite du purpura rhumatoïde ?",
+ "contexte": "La néphropathie à IgA est la glomérulonéphrite primitive la plus fréquente. Elle peut évoluer vers l'insuffisance rénale chronique, y compris chez l'enfant et l'adolescent, chez qui la néphrite du purpura rhumatoïde (vascularite à IgA) en partage les lésions histologiques. Le traitement repose sur les mesures de néphroprotection, en particulier les inhibiteurs de l'enzyme de conversion ou les antagonistes des récepteurs de l'angiotensine II, et sur des corticoïdes ou immunosuppresseurs selon les cas.\n\nLes données de traitements ciblés chez l'enfant sont limitées. Le zigakibart est un anticorps monoclonal dirigé contre APRIL, un facteur impliqué dans la production des IgA1 galactose-déficientes, au centre de la physiopathologie de la maladie ; il est évalué chez l'adulte dans la néphropathie à IgA. Cette étude de phase 3 à bras unique, promue par Novartis, évalue son efficacité, sa pharmacocinétique, sa pharmacodynamie et sa tolérance chez des participants de 2 à moins de 18 ans. Elle comprend une période de présélection, une période de run-in avec optimisation du traitement de fond, une période de traitement puis un suivi de sécurité. Trois cohortes d'âge sont prévues (12-17 ans, 6-11 ans, 2-5 ans), l'inclusion débutant par les adolescents afin de recueillir d'abord les données de pharmacocinétique et de tolérance. Au plus 10 participants avec néphrite du purpura rhumatoïde seront inclus.",
+ "interet": "L'étude pourrait fournir les premières données pédiatriques d'un traitement ciblant APRIL dans la néphropathie à IgA. Elle pourrait documenter la réduction de la protéinurie et les doses adaptées au poids. Elle ne permettra pas de comparaison à un groupe témoin.",
+ "profil": "Des enfants et adolescents de 2 à 17 ans atteints de néphropathie à IgA primitive ou de néphrite du purpura rhumatoïde, avec protéinurie persistante malgré un traitement de fond optimisé.",
+ "inclusion": [
+  "Âge de 2 à moins de 18 ans",
+  "Néphropathie à IgA prouvée par biopsie (< 3 ans), ou néphrite du purpura rhumatoïde avec lésions de néphropathie à IgA (10 participants au plus)",
+  "DFG estimé ≥ 30 mL/min/1,73 m² (équation de Schwartz)",
+  "Rapport protéinurie/créatininurie > 0,75 g/g, sans baisse ≥ 30 % pendant le run-in",
+  "Traitement par IEC ou ARA2 à dose maximale tolérée et stable, ou intolérance/réfractarité documentée",
+  "Autres traitements de fond (diurétiques, iSGLT2, antagonistes de l'endothéline, MRA) à dose stable",
+  "Poids minimal selon la cohorte"
+ ],
+ "exclusion": [
+  "Autre néphropathie ou autre cause de maladie rénale chronique associée",
+  "Syndrome néphrotique actuel ou antérieur",
+  "Insuffisance rénale aiguë en cours ou glomérulonéphrite rapidement progressive suspectée",
+  "Purpura vasculaire aigu datant de moins d'une semaine",
+  "Taux d'IgG, IgA ou IgM inférieurs à la normale",
+  "Infection sévère en cours",
+  "Autre médicament expérimental récent ou hypersensibilité aux traitements de l'étude"
+ ],
+ "bras": [
+  {
+   "nom": "Zigakibart",
+   "traitement": "Zigakibart (anticorps monoclonal), à des doses variables selon le poids, en bras unique ouvert"
+  }
+ ],
+ "duree": "Run-in, traitement puis suivi de sécurité ; critère principal évalué à la semaine 40",
+ "critere": "Variation de la protéinurie entre l'inclusion et la semaine 40.",
+ "relu": "2026-12-14"
+}

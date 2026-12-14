@@ -1,0 +1,38 @@
+{
+ "h": "28f348cb1288",
+ "date": "2026-12-14",
+ "titre": "RO7871996 sous-cutané dans le lupus systémique actif : première administration chez l'homme",
+ "question": "Le RO7871996 administré par voie sous-cutanée, en doses uniques puis répétées croissantes, est-il sûr et bien toléré chez des adultes ayant un lupus systémique actif ?",
+ "contexte": "Le lupus érythémateux systémique (LES) est une maladie auto-immune hétérogène traitée par hydroxychloroquine, corticoïdes et immunosuppresseurs, complétés par des biothérapies comme le bélimumab ou l'anifrolumab. Une proportion importante de patients garde une maladie active et reste exposée aux corticoïdes et à leurs séquelles.\n\nLe registre ne précise ni la nature ni le mécanisme du RO7871996. Les critères d'exclusion mentionnent toutefois un antécédent de traitement ciblant les lymphocytes B (avec un délai de sevrage), ainsi que le RO7507062, ce qui suggère une molécule de développement liée à cette voie ; c'est une hypothèse et non une information du registre.\n\nCet essai de phase 1 est une première administration chez l'homme chez des patients lupiques. Il comprend une partie à dose unique croissante (SAD) puis une partie à doses répétées croissantes (MAD), suivies d'une phase 2. Il est promu par Hoffmann-La Roche et prévoit 70 participants, sans insu ni groupe contrôle dans la partie décrite. Les critères principaux portent sur la tolérance : événements indésirables limitant la dose et événements indésirables en général.",
+ "interet": "Il s'agit d'une étape très précoce du développement d'une nouvelle option sous-cutanée pour le LES. L'étude renseignera la tolérance, les doses à retenir et un premier signal d'efficacité, sans pouvoir modifier la pratique à ce stade.",
+ "profil": "Des adultes de 18 à 70 ans ayant un lupus systémique actif malgré un traitement de fond stable.",
+ "inclusion": [
+  "Âge de 18 à 70 ans",
+  "LES diagnostiqué depuis ≥ 24 semaines (critères EULAR/ACR 2019)",
+  "Auto-anticorps du lupus positifs documentés",
+  "SLEDAI-2K ≥ 4 avec au moins un item clinique positif",
+  "Corticoïdes oraux ou immunosuppresseur conventionnel à dose stable"
+ ],
+ "exclusion": [
+  "Grossesse, allaitement ou projet de grossesse dans environ 4 mois",
+  "Atteinte neuropsychiatrique lupique active ou instable",
+  "Syndrome des antiphospholipides catastrophique ou sévère dans les 12 mois",
+  "Manifestation du LES menaçant un organe",
+  "Antécédent de lymphohistiocytose hémophagocytaire, de syndrome d'activation macrophagique, de LEMP ou de cancer dans les 5 ans",
+  "Infection active, hors mycose unguéale",
+  "Exposition préalable au RO7871996, au RO7507062 ou à un traitement ciblant les lymphocytes B sans sevrage suffisant"
+ ],
+ "bras": [
+  {
+   "nom": "SAD : RO7871996",
+   "traitement": "Dose unique croissante sous-cutanée, selon le schéma du protocole"
+  },
+  {
+   "nom": "MAD : RO7871996",
+   "traitement": "Doses répétées croissantes sous-cutanées, selon le schéma du protocole"
+  }
+ ],
+ "duree": "Jusqu'à environ 13 mois",
+ "critere": "Pourcentage de participants ayant un événement indésirable limitant la dose, et pourcentage ayant un événement indésirable, jusqu'à environ 13 mois",
+ "relu": "2026-12-14"
+}

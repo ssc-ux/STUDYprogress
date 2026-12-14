@@ -1,0 +1,38 @@
+{
+ "h": "6746545faada",
+ "date": "2026-12-14",
+ "titre": "Combinaison Mollii : faisabilité d'un essai dans l'ataxie et la paraplégie spastique héréditaires",
+ "question": "Un essai randomisé en double insu, en cross-over contre dispositif factice, de la combinaison d'électrostimulation Exopulse Mollii à domicile est-il faisable chez des personnes atteintes d'ataxie ou de paraplégie spastique héréditaire ?",
+ "contexte": "Les ataxies héréditaires et les paraplégies spastiques héréditaires (PSH) sont des maladies neurologiques rares et progressives. Elles entraînent des troubles de la marche et de l'équilibre, une spasticité, une fatigue et une perte d'autonomie. Les traitements sont surtout symptomatiques et reposent sur la rééducation.\n\nL'Exopulse Mollii est une combinaison portable dont les électrodes intégrées délivrent une stimulation électrique de basse fréquence sur des groupes musculaires choisis, avec l'objectif de réduire l'hyperactivité musculaire et d'améliorer le mouvement. Elle est déjà utilisée en pratique dans diverses atteintes neurologiques, mais les données dans l'ataxie et la PSH sont limitées.\n\nIl s'agit d'un essai de faisabilité, mixte (quantitatif et qualitatif), randomisé, en double insu et en cross-over : les participants reçoivent 4 semaines de stimulation active puis 4 semaines de stimulation factice, ou l'inverse, séparées par 4 semaines de sevrage. Il est promu par l'Université de Plymouth, avec plusieurs universités et hôpitaux partenaires et un groupe de patients. L'objectif n'est pas de mesurer l'efficacité mais de savoir si un essai définitif multicentrique est réalisable : recrutement, rétention, adhésion, acceptabilité, maintien de l'insu. Des entretiens qualitatifs complètent le volet quantitatif.",
+ "interet": "Les résultats détermineront si un essai d'efficacité de plus grande taille est réalisable dans ces maladies rares et orienteront son design et ses critères. Aucune conclusion sur l'efficacité de la combinaison n'est attendue.",
+ "profil": "Des enfants (à partir de 5 ans) et des adultes atteints d'ataxie héréditaire ou de paraplégie spastique héréditaire.",
+ "inclusion": [
+  "Âge ≥ 5 ans",
+  "Diagnostic clinique confirmé de PSH ou d'ataxie",
+  "Difficultés fonctionnelles rapportées liées à la maladie",
+  "Capacité physique à enfiler et retirer la combinaison",
+  "Participation possible aux évaluations à distance par visioconférence",
+  "Consentement (adulte) ou accord parental (enfant)"
+ ],
+ "exclusion": [
+  "Dispositif électronique implanté (pacemaker, défibrillateur, stimulateur cérébral profond, pompe à baclofène)",
+  "Épilepsie non contrôlée ou antécédent de crises contre-indiquant la stimulation",
+  "Maladie cutanée importante, plaies ouvertes ou escarres",
+  "Grossesse en cours",
+  "Participation à une autre étude interventionnelle susceptible d'influencer les résultats",
+  "Difficulté médicale, cognitive ou de communication empêchant une participation sûre"
+ ],
+ "bras": [
+  {
+   "nom": "Séquence active puis factice",
+   "traitement": "Combinaison Mollii active 4 semaines, sevrage 4 semaines, puis combinaison factice 4 semaines"
+  },
+  {
+   "nom": "Séquence factice puis active",
+   "traitement": "Combinaison Mollii factice 4 semaines, sevrage 4 semaines, puis combinaison active 4 semaines"
+  }
+ ],
+ "duree": "Environ 14 semaines par participant (suivi jusqu'à 1 an selon le registre)",
+ "critere": "Critères de faisabilité : rétention des participants, adhésion, acceptabilité et nombre d'événements indésirables, à 14 semaines et à 1 an",
+ "relu": "2026-12-14"
+}

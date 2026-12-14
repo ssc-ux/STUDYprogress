@@ -1,0 +1,32 @@
+{
+ "h": "698e9cfbb94f",
+ "date": "2026-12-14",
+ "titre": "Deucravacitinib associé à une décroissance des corticoïdes dans l'artérite à cellules géantes",
+ "question": "Le deucravacitinib associé à une décroissance programmée de la prednisone permet-il une rémission sans rechute à 26 semaines dans l'artérite à cellules géantes ?",
+ "contexte": "L'artérite à cellules géantes (ACG) est la vascularite des grands vaisseaux la plus fréquente après 50 ans. Son traitement repose sur une corticothérapie prolongée, responsable de nombreux effets indésirables, avec des rechutes fréquentes à la décroissance. Le tocilizumab, inhibiteur de l'IL-6, est l'option d'épargne cortisonique validée, mais il ne convient pas à tous les patients et des rechutes surviennent.\n\nLe deucravacitinib est un inhibiteur sélectif de TYK2, une kinase impliquée dans la signalisation de l'IL-12, de l'IL-23 et des interférons de type I, voies qui participent à la pathogénie de l'ACG. Il est utilisé dans le psoriasis, mais n'a pas d'indication dans l'ACG.\n\nCet essai monocentrique, ouvert et à bras unique, est promu par le Second Affiliated Hospital de l'Université de Zhejiang. Trente patients de 50 ans ou plus, ayant une ACG active récente ou en rechute, reçoivent 6 mg/j de deucravacitinib avec une décroissance protocolisée de la prednisone pendant 26 semaines. Des critères secondaires explorent le délai de rémission, les rechutes, la qualité de vie (SF-36), la VS et la CRP, des cytokines sériques et le TEP-scanner.",
+ "interet": "Si le signal est favorable, une alternative orale à l'inhibition de l'IL-6 pourrait être explorée dans l'ACG, avec une épargne cortisonique. Une étude ouverte sans comparateur ne permettra qu'un signal préliminaire.",
+ "profil": "Des adultes de 50 ans ou plus ayant une artérite à cellules géantes active, nouvelle ou en rechute, sous prednisone.",
+ "inclusion": [
+  "Âge ≥ 50 ans, ACG selon les critères du protocole (VS ≥ 50 mm/h ou CRP ≥ 10 mg/L, symptômes crâniens ou PPR, biopsie ou imagerie positive)",
+  "ACG active, nouvelle ou en rechute, dans les 4 semaines avant l'inclusion",
+  "Prednisone ≥ 40 mg/j reçue avant l'inclusion et ≥ 20 mg/j à l'inclusion",
+  "Maladie stable permettant de débuter la décroissance protocolisée des corticoïdes",
+  "Corticoïdes ou immunosuppresseur à dose stable dans les 4 semaines avant le dépistage"
+ ],
+ "exclusion": [
+  "Exposition antérieure à un inhibiteur de JAK",
+  "Inhibiteur de l'IL-6 dans les 4 semaines, ou rechute sous inhibiteur de l'IL-6",
+  "Hépatite B ou C active, tuberculose active ou cancer dans les 5 ans",
+  "Transaminases > 3 N, DFGe ≤ 30 mL/min, hémoglobine < 80 g/L, leucocytes < 3 G/L, plaquettes < 75 G/L",
+  "Grossesse, allaitement ou projet de grossesse"
+ ],
+ "bras": [
+  {
+   "nom": "Deucravacitinib + décroissance de la prednisone",
+   "traitement": "Deucravacitinib 6 mg par voie orale une fois par jour, avec prednisone ou prednisolone de 20 à 60 mg/j au départ puis décroissance protocolisée"
+  }
+ ],
+ "duree": "26 semaines",
+ "critere": "Proportion de patients en rémission sans rechute à la semaine 26 (clinique, VS, CRP et respect de la décroissance de la prednisone)",
+ "relu": "2026-12-14"
+}
